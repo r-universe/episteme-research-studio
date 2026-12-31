@@ -6,3 +6,7 @@
 	path = homonymos
 	url = https://github.com/Episteme-Research-Studio/homonymos
 	subdir = r/homonymos
+[submodule "kanones"]
+	path = kanones
+	url = https://github.com/Episteme-Research-Studio/kanones
+	subdir = r/kanones
